@@ -1,0 +1,3 @@
+- insert:
+    - id: aliyun-quota
+      name: 'dsh-aliyun-quota'

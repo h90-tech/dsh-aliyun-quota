@@ -1,0 +1,12 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M9.42 27.2A11.2 11.2 0 1 1 26.58 27.2" stroke="url(#aq-ring)" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M18 21L24.4 14.75" stroke="#1B8A80" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="18" cy="21" r="2" fill="#1B8A80"/>
+  <circle cx="25.15" cy="13.95" r="1.15" fill="#E96515"/>
+  <defs>
+    <linearGradient id="aq-ring" x1="8.5" y1="26" x2="27.5" y2="10.5" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F4A545"/>
+      <stop offset="1" stop-color="#E96515"/>
+    </linearGradient>
+  </defs>
+</svg>

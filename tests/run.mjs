@@ -1,0 +1,7 @@
+import './rpc.test.mjs'
+import './quota.test.mjs'
+import './auth.test.mjs'
+import './service-format.test.mjs'
+import './web-summary.test.mjs'
+import './billing-assets.test.mjs'
+import './ui-manifest.test.mjs'

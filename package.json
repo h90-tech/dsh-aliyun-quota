@@ -1,0 +1,59 @@
+{
+  "name": "dsh-aliyun-quota",
+  "version": "1.0.0",
+  "description": "Show Alibaba Cloud coupon balance and fund-account assets via BSS OpenAPI in the DSH composer; also provides Quota Center tools and a CLI.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/h90-tech/dsh-aliyun-quota.git"
+  },
+  "homepage": "https://github.com/h90-tech/dsh-aliyun-quota#readme",
+  "bugs": {
+    "url": "https://github.com/h90-tech/dsh-aliyun-quota/issues"
+  },
+  "main": "./index.js",
+  "bin": {
+    "aliyun-quota": "./bin/aliyun-quota.mjs"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./lib/*": "./lib/*"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "bin",
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "check": "node --check index.js && node --check client.js && node --check lib/auth.mjs && node --check lib/rpc.mjs && node --check lib/quota.mjs && node --check lib/format.mjs && node --check lib/service.mjs && node --check lib/web-summary.mjs && node --check lib/billing-assets.mjs && node --check bin/aliyun-quota.mjs",
+    "test": "node tests/run.mjs"
+  },
+  "engines": {
+    "node": ">=20",
+    "dsh": "^0.3.0-rc.5"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}

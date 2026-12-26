@@ -1,7 +1,5 @@
 # 阿里云额度查询
 
-[![test](https://github.com/h90-tech/dsh-aliyun-quota/actions/workflows/test.yml/badge.svg)](https://github.com/h90-tech/dsh-aliyun-quota/actions/workflows/test.yml)
-
 输入框底部的「阿里云资产」入口只显示**卡券剩余额度**和**资金账户 → 资产信息**，直接通过阿里云费用与成本 BSS OpenAPI 查询，不需要打开浏览器。另附 `aliyun_quota` 工具和零依赖 CLI `aliyun-quota`，可单独查询阿里云配额中心的资源配额。
 
 > 底部卡片与配额中心查询是两条独立数据路径：底部只查卡券余额与资金账户资产，不显示 ECS/VPC 等资源配额。

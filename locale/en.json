@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Alibaba Cloud assets and quotas",
+    "description": "The Alibaba Cloud Assets shortcut below the composer shows only the coupon balance and fund-account assets (available limit, cash balance, and stored-value cards). It reads them headlessly through the Alibaba Cloud Billing and Cost BSS OpenAPI using the existing Aliyun CLI login or environment credentials, with no browser window needed. The bundle also provides the aliyun_quota tool and an aliyun-quota CLI for Quota Center resource queries. Everything is read-only; it does not submit top-ups, withdrawals, or quota applications."
+  }
+}
